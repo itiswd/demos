@@ -320,7 +320,7 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
   <div class="fcol fbrand"><span class="flogo"><img class="footer-mark" src="mark.svg" alt=""></span><p data-text="tagline"></p></div>
   <nav class="fcol"><h4 data-text="quickLinks"></h4><a href="#services" data-text="servicesTitle"></a><a href="#about" data-text="aboutTitle"></a><a href="#location" data-text="location"></a></nav>
   <div class="fcol"><h4 data-text="contactTitle"></h4><a class="fphone" data-phone></a><span data-text="address"></span></div>
-</div><div class="wrap fbar"><span id="copy"></span><a href="#top" class="ftop" aria-label="top">&uarr;</a></div></footer><p style="margin:0;padding:10px 16px;text-align:center;font-size:12px;background:#0b141d;color:#aab3bf">نموذج تجريبي للعرض · Demo preview</p>
+</div><div class="wrap fbar"><span id="copy"></span><a href="#top" class="ftop" aria-label="top">&uarr;</a></div><p class="demo-note" style="margin:0;padding:14px 16px 0;text-align:center;font-size:13px;color:#c3cbd5">نموذج تجريبي للعرض · Demo preview</p></footer>
 <a class="float-chat" data-act="chat"></a>
 <div class="dock"><a class="btn solid" data-act="call"></a><a class="btn" data-act="chat"></a></div>
 </div>
@@ -446,7 +446,7 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
       r.append(d,el('span',L(h.time)));return r;
     }));
     {const c=document.createElement('canvas').getContext('2d',{willReadFrequently:true});c.fillStyle=getComputedStyle($('.btn.solid')).getPropertyValue('--primary').trim()||'#000';c.fillRect(0,0,1,1);
-      const [r,g,b]=c.getImageData(0,0,1,1).data;root.classList.toggle('dark-primary',.2126*r+.7152*g+.0722*b<62)}
+      const [r,g,b]=c.getImageData(0,0,1,1).data;c.fillStyle=getComputedStyle($('.btn.solid')).getPropertyValue('--accent').trim()||'#000';c.fillRect(0,0,1,1);const ac=[...c.getImageData(0,0,1,1).data].slice(0,3),grey=Math.max(...ac)-Math.min(...ac)<48;root.classList.toggle('dark-primary',.2126*r+.7152*g+.0722*b<62&&!grey)}
     if(!data.hours.length){
       $('.hours').hidden=true;$('.fact[data-icon="clock"]').hidden=true;
       const sp=$('.about .split');if(data.about_photo)sp.append($('.about-photo'));else sp.classList.add('solo');
