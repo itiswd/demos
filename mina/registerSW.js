@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/demos/mina/sw.js', { scope: '/demos/mina/' })})}
