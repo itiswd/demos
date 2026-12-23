@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Perfect Dental | وجع ضرس ولا معاد التنظيف جه؟</title>
-<link rel="icon" href="logo.svg">
+<link rel="icon" href="mark.svg">
 <meta property="og:title" content="Perfect Dental | وجع ضرس ولا معاد التنظيف جه؟">
 <meta name="description" content="Perfect Dental - ١٢٦ شارع عثمان بن عفان، مصر الجديدة - 010 2034 3099">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--primary:#0f766e;--primary-dark:#115e59;--accent:#f59e0b;--bg:#f0fdfa;--ink:#111d28;--muted:#495967;--line:#dce2e5;--paper:#f7f7f4;--font:"IBM Plex Sans Arabic";--r:14px;--pad:clamp(16px,4vw,64px);--space:clamp(56px,7vw,112px);--ease:cubic-bezier(.22,.8,.24,1);--start:left;--dx:-24px}
+:root{--primary:#1f5a70;--primary-dark:#1e4352;--accent:#3f8fa8;--bg:#eff8f9;--ink:#111d28;--muted:#495967;--line:#dce2e5;--paper:#f7f7f4;--font:"IBM Plex Sans Arabic";--r:14px;--pad:clamp(16px,4vw,64px);--space:clamp(56px,7vw,112px);--ease:cubic-bezier(.22,.8,.24,1);--start:left;--dx:-24px}
 [dir=rtl]{--start:right;--dx:24px}
 .radius-6{--r:6px}.radius-24{--r:24px}
 *{box-sizing:border-box;min-width:0}
@@ -44,8 +44,7 @@ header.scrolled{transform:translateY(-12px);box-shadow:0 4px 24px #13283512}
 .mono{width:clamp(42px,5vw,54px);aspect-ratio:1;flex:none;display:grid;place-items:center}
 .mono img,.footer-mark{border-radius:12px;object-fit:contain}
 .footer-brand{display:flex;align-items:center;gap:12px}
-.footer-mark{width:44px;height:44px;background:white}
-.footer-mark[src="mark.svg"]{padding:4px}
+.footer-mark{width:44px;height:44px;background:transparent}
 @media(max-width:520px){.brand b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3;font-size:14px}}
 .mono :is(img,svg){width:100%;height:100%;object-fit:contain}
 .brand.wide .mono{width:auto;aspect-ratio:auto;height:clamp(36px,3.4vw,46px)}
@@ -67,8 +66,6 @@ header.scrolled{transform:translateY(-12px);box-shadow:0 4px 24px #13283512}
 .scene img,.strip img{display:block;width:100%;height:100%;object-fit:cover}
 .hero:not(.photo){background:linear-gradient(120deg,var(--paper),var(--bg))}
 .hero:not(.photo) .hero-grid{margin-inline:auto;padding-block:clamp(56px,10vw,152px)}
-.scene:has(img[src="sign.jpg"]) .camera{inset:0}
-.scene img[src="sign.jpg"],.strip img:is([src="living-room.jpg"],[src="renovation.jpg"]){object-fit:contain;background:var(--paper)}
 .scene.unavailable{background:linear-gradient(125deg,var(--primary-dark),var(--primary))}
 .scene:after{content:"";background:linear-gradient(#071321a8,#071321ed)}
 .hero-grid,.services,.split,.band .wrap{display:grid;gap:32px}
@@ -248,13 +245,23 @@ footer .wrap.fgrid{display:grid!important;grid-template-columns:1fr;gap:32px;ali
 footer .fcol{display:grid;gap:10px;justify-items:start}
 footer h4{margin:0 0 6px;font-size:14px;color:#fff;opacity:.55;font-weight:600}
 footer .fcol a{color:#dae0e6;text-decoration:none;transition:color .2s}footer .fcol a:hover{color:#fff}
-footer .flogo{background:#fff;border-radius:14px;padding:10px 16px;display:inline-flex}
-footer .flogo .footer-mark{height:44px!important;width:auto!important;padding:0!important;background:none!important;border-radius:0!important}
+footer .flogo{background:#000;display:inline-flex}
+footer .flogo .footer-mark{height:64px!important;width:auto!important;padding:0!important;background:none!important;border-radius:0!important}
 footer .fbrand p{margin:6px 0 0;color:#aab3bf;max-width:34ch;line-height:1.7}
 footer .fphone{direction:ltr;unicode-bidi:isolate;font-size:20px;font-weight:600;color:#fff!important}
 footer .wrap.fbar{display:flex!important;justify-content:space-between;align-items:center;margin-top:clamp(32px,4vw,56px);padding-top:20px;border-top:1px solid #ffffff1f;color:#8b95a3;font-size:13px;padding-inline-end:0!important}
 footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e;display:grid;place-items:center;color:#fff;text-decoration:none;transition:background .2s}footer .ftop:hover{background:#ffffff14}
 @media(min-width:1024px){footer{padding-bottom:28px!important}}
+</style>
+<style>
+header,footer,.hero-B .scene{background:#000}
+header :is(.brand,.links a,.lang),header :is(.links a,.lang):is(:hover,:focus-visible){color:#fff}
+header .brand .mono{width:auto!important;max-width:none!important;height:56px;aspect-ratio:auto}
+header .brand .mono img{width:auto!important;max-height:none!important;height:56px!important;max-width:none!important;border-radius:0}
+header .brand b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:779px){header .brand .mono,header .brand .mono img{height:48px!important}}
+.hero-B .scene .camera{inset:0;transform:none!important}
+.hero-B .scene img{object-fit:contain;animation:none!important}
 </style>
 <meta name="robots" content="noindex,nofollow"></head>
 <body>
@@ -262,14 +269,14 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
 <p id="notice" class="wrap" hidden>بيانات الموقع غير مضافة بعد. Site data is missing.</p>
 <div id="app" hidden>
 <header><div class="wrap nav">
-  <a href="#top" class="brand"><span class="mono" id="mono"><img src="logo.svg" alt=""></span><b data-text="name"></b></a>
+  <a href="#top" class="brand"><span class="mono" id="mono"><img src="logo.png" alt=""></span><b data-text="name"></b></a>
   <nav class="links"><a href="#services" data-text="servicesTitle"></a><a href="#about" data-text="aboutTitle"></a><a href="#location" data-text="location"></a></nav>
   <div class="tools"><button class="lang" id="toggle" type="button"></button><a class="btn sm solid" data-act="call"></a></div>
 </div></header>
 
 <main id="top">
 <section class="hero">
-<div class="scene" hidden><div class="camera"><img alt="" loading="eager" fetchpriority="high"></div></div>
+<div class="scene" hidden><div class="camera"><img src="hero-logo.webp" alt="شعار Perfect Dental" loading="eager" fetchpriority="high"></div></div>
 <div class="wrap hero-grid">
   <div>
     <h1 data-text="name"></h1>
@@ -317,7 +324,7 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
 </main>
 
 <footer><div class="wrap fgrid">
-  <div class="fcol fbrand"><span class="flogo"><img class="footer-mark" src="logo.svg" alt=""></span><p data-text="tagline"></p></div>
+  <div class="fcol fbrand"><span class="flogo"><img class="footer-mark" src="logo.png" alt=""></span><p data-text="tagline"></p></div>
   <nav class="fcol"><h4 data-text="quickLinks"></h4><a href="#services" data-text="servicesTitle"></a><a href="#about" data-text="aboutTitle"></a><a href="#location" data-text="location"></a></nav>
   <div class="fcol"><h4 data-text="contactTitle"></h4><a class="fphone" data-phone></a><span data-text="address"></span></div>
 </div><div class="wrap fbar"><span id="copy"></span><a href="#top" class="ftop" aria-label="top">&uarr;</a></div><p class="demo-note" style="margin:0;padding:14px 16px 0;text-align:center;font-size:13px;color:#c3cbd5">نموذج تجريبي للعرض · Demo preview</p></footer>
@@ -325,7 +332,7 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
 <div class="dock"><a class="btn solid" data-act="call"></a><a class="btn" data-act="chat"></a></div>
 </div>
 
-<script id="site-data" type="application/json">{"name": {"ar": "Perfect Dental", "en": "Perfect Dental"}, "subtitle": {"ar": "عيادة أسنان", "en": "Dental Clinic"}, "tagline": {"ar": "وجع ضرس ولا معاد التنظيف جه؟", "en": "Toothache or time for a cleaning?"}, "niche": "dentist", "phone_display": "010 2034 3099", "phone_tel": "+201020343099", "whatsapp": "201020343099", "whatsapp_text": {"ar": "السلام عليكم، ممكن أعرف أقرب معاد لكشف أسنان؟", "en": "Hi, when is your next available dental appointment?"}, "address": {"ar": "١٢٦ شارع عثمان بن عفان، مصر الجديدة", "en": "126 Othman Ibn Affan Street, Heliopolis"}, "lat": 30.1045019, "lon": 31.3492988, "theme": {"primary": "#2c62c7", "primary_dark": "#224c9b", "accent": "#3aa0e8", "bg": "#ecfeff"}, "style": {"hero": "B", "cards": "soft", "radius": 24, "rhythm": "reverse", "accent": "rule"}, "logo_svg": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath stroke=\"#2c62c7\" d=\"M17 54V23C17 6 46 4 48 22Q51 42 29 43\"/\u003e\u003cpath stroke=\"#3aa0e8\" d=\"M28 26L35 33L55 11\"/\u003e\u003c/svg\u003e", "hero_icon": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath stroke=\"#2c62c7\" d=\"M17 54V23C17 6 46 4 48 22Q51 42 29 43\"/\u003e\u003cpath stroke=\"#3aa0e8\" d=\"M28 26L35 33L55 11\"/\u003e\u003c/svg\u003e", "services": [{"icon": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"M8 14s1.5 2 4 2 4-2 4-2\"/\u003e\u003cpath d=\"M9 9h.01M15 9h.01\"/\u003e\u003c/svg\u003e", "title": {"ar": "كشف أسنان", "en": "Dental exam"}, "desc": {"ar": "بنكشف على الأسنان واللثة ونشرح لك إيه اللي محتاج علاج الأول.", "en": "We check your teeth and gums and explain what needs attention first."}}, {"icon": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z\"/\u003e\u003cpath d=\"M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z\"/\u003e\u003c/svg\u003e", "title": {"ar": "تنظيف وتبييض", "en": "Cleaning and whitening"}, "desc": {"ar": "بنشيل الجير ونوضح لك الفرق بين التلميع والتبييض.", "en": "We remove tartar and explain how polishing differs from whitening."}}, {"icon": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.5 3 1 6 2.5 6s1.5-4 2.5-5.5c.5-.8 1.5-.8 2 0 1 1.5 1 5.5 2.5 5.5s2-3 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z\"/\u003e\u003c/svg\u003e", "title": {"ar": "حشو وعلاج عصب", "en": "Fillings and root canals"}, "desc": {"ar": "بعد الكشف بنشرح لك إمتى الحشو يكفي وإمتى الضرس يحتاج علاج عصب.", "en": "After the exam, we explain whether a filling is enough or you may need a root canal."}}, {"icon": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"M8 12l3 3 5-6\"/\u003e\u003c/svg\u003e", "title": {"ar": "تقويم وتركيبات", "en": "Braces and crowns"}, "desc": {"ar": "اسأل عن تقويم الأسنان أو تركيب طربوش لسن مكسور.", "en": "Ask about straightening your teeth or fitting a crown on a broken tooth."}}], "about": {"ar": "وقت الحجز، قول لنا لو فيه سن معين مضايقك بقاله فترة. ولو عندك أشعة قديمة على نفس السن، هاتها معاك يوم الكشف.", "en": "When you book, tell us which tooth is bothering you and for how long. Bring any previous X-rays of that tooth."}, "hours": [{"day": {"ar": "السبت", "en": "Saturday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الأحد", "en": "Sunday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الاثنين", "en": "Monday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الثلاثاء", "en": "Tuesday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الأربعاء", "en": "Wednesday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الخميس", "en": "Thursday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الجمعة", "en": "Friday"}, "time": {"ar": "مغلق", "en": "Closed"}}], "reviews_note": {"ar": "آراء عملاء Perfect Dental على جوجل هتظهر هنا قريباً.", "en": "Google reviews for Perfect Dental will appear here soon."}, "year": 2026, "font": "IBM Plex Sans Arabic", "logo": "logo.svg", "about_photo": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format\u0026fit=crop\u0026q=80\u0026w=1200", "logo_en": "", "brand_lines": null, "social": {}, "hero_image": "sign-hero.webp", "gallery": [], "hero_alt": {"ar": "لافتة بيرفيكت دينتال", "en": "Perfect Dental Clinic sign"}}</script>
+<script id="site-data" type="application/json">{"name": {"ar": "Perfect Dental", "en": "Perfect Dental"}, "subtitle": {"ar": "عيادة أسنان", "en": "Dental Clinic"}, "tagline": {"ar": "وجع ضرس ولا معاد التنظيف جه؟", "en": "Toothache or time for a cleaning?"}, "niche": "dentist", "phone_display": "010 2034 3099", "phone_tel": "+201020343099", "whatsapp": "201020343099", "whatsapp_text": {"ar": "السلام عليكم، ممكن أعرف أقرب معاد لكشف أسنان؟", "en": "Hi, when is your next available dental appointment?"}, "address": {"ar": "١٢٦ شارع عثمان بن عفان، مصر الجديدة", "en": "126 Othman Ibn Affan Street, Heliopolis"}, "lat": 30.1045019, "lon": 31.3492988, "theme": {"primary": "#1f5a70", "primary_dark": "#1e4352", "accent": "#3f8fa8", "bg": "#eff8f9"}, "style": {"hero": "B", "cards": "soft", "radius": 24, "rhythm": "reverse", "accent": "rule"}, "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#fff\"/><path fill=\"#1e4352\" d=\"M32 14C17 6 7 17 14 32C17 38 17 54 24 54C29 54 27 36 32 36S35 54 40 54C47 54 47 38 50 32C57 17 47 6 32 14Z\"/></svg>", "hero_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#fff\"/><path fill=\"#1e4352\" d=\"M32 14C17 6 7 17 14 32C17 38 17 54 24 54C29 54 27 36 32 36S35 54 40 54C47 54 47 38 50 32C57 17 47 6 32 14Z\"/></svg>", "services": [{"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2\"/><path d=\"M9 9h.01M15 9h.01\"/></svg>", "title": {"ar": "كشف أسنان", "en": "Dental exam"}, "desc": {"ar": "بنكشف على الأسنان واللثة ونشرح لك إيه اللي محتاج علاج الأول.", "en": "We check your teeth and gums and explain what needs attention first."}}, {"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z\"/><path d=\"M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z\"/></svg>", "title": {"ar": "تنظيف وتبييض", "en": "Cleaning and whitening"}, "desc": {"ar": "بنشيل الجير ونوضح لك الفرق بين التلميع والتبييض.", "en": "We remove tartar and explain how polishing differs from whitening."}}, {"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.5 3 1 6 2.5 6s1.5-4 2.5-5.5c.5-.8 1.5-.8 2 0 1 1.5 1 5.5 2.5 5.5s2-3 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z\"/></svg>", "title": {"ar": "حشو وعلاج عصب", "en": "Fillings and root canals"}, "desc": {"ar": "بعد الكشف بنشرح لك إمتى الحشو يكفي وإمتى الضرس يحتاج علاج عصب.", "en": "After the exam, we explain whether a filling is enough or you may need a root canal."}}, {"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12l3 3 5-6\"/></svg>", "title": {"ar": "تقويم وتركيبات", "en": "Braces and crowns"}, "desc": {"ar": "اسأل عن تقويم الأسنان أو تركيب طربوش لسن مكسور.", "en": "Ask about straightening your teeth or fitting a crown on a broken tooth."}}], "about": {"ar": "وقت الحجز، قول لنا لو فيه سن معين مضايقك بقاله فترة. ولو عندك أشعة قديمة على نفس السن، هاتها معاك يوم الكشف.", "en": "When you book, tell us which tooth is bothering you and for how long. Bring any previous X-rays of that tooth."}, "hours": [{"day": {"ar": "السبت", "en": "Saturday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الأحد", "en": "Sunday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الاثنين", "en": "Monday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الثلاثاء", "en": "Tuesday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الأربعاء", "en": "Wednesday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الخميس", "en": "Thursday"}, "time": {"ar": "1 م - 10 م", "en": "1 PM - 10 PM"}}, {"day": {"ar": "الجمعة", "en": "Friday"}, "time": {"ar": "مغلق", "en": "Closed"}}], "reviews_note": {"ar": "آراء عملاء Perfect Dental على جوجل هتظهر هنا قريباً.", "en": "Google reviews for Perfect Dental will appear here soon."}, "year": 2026, "font": "IBM Plex Sans Arabic", "logo": "logo.png", "about_photo": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1200", "logo_en": "", "brand_lines": null, "social": {}, "hero_image": "hero-logo.webp", "gallery": [], "hero_alt": {"ar": "شعار Perfect Dental", "en": "Perfect Dental logo"}}</script>
 <script>
 (()=>{
   const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
@@ -412,7 +419,7 @@ footer .ftop{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff2e
     if(bl){bb.replaceChildren(el('span',bl[0],'bl1'),el('span',bl[1],'bl2'));bb.classList.add('lockup')}else bb.classList.remove('lockup');
     all('.mono img,.footer-mark').forEach(im=>{
       if(data.logo_en&&data.logo){const want=ar?data.logo:data.logo_en;if(im.getAttribute('src')!==want)im.src=want}
-      im.onerror=()=>{im.onerror=null;im.src='mark.svg'};
+      im.onerror=()=>{im.onerror=null;im.alt=data.name[lang]};
       const wide=()=>{const w=im.naturalWidth/(im.naturalHeight||1)>1.8;im.classList.toggle('wide',w);if(im.closest('.brand'))im.closest('.brand').classList.toggle('wide',w)};
       if(im.complete&&im.naturalWidth) wide(); else im.addEventListener('load',wide,{once:true});
       if(im.complete&&!im.naturalWidth) im.onerror();
